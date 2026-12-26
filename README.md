@@ -1,6 +1,10 @@
-# Motionexa Offer Website
+# Motionexa Website + Portfolio
 
-Futuristic, feature-rich 3D offer website for **Motionexa**, a content agency for Hyderabad small restaurants, D2C brands, clinics, cafes and local businesses.
+Official website and portfolio for **Motionexa**, a content agency for Hyderabad small restaurants, D2C brands, clinics, cafes and local businesses.
+
+Live website: https://motionexamedia.vercel.app/
+
+The portfolio is inside this website — selected films, graphic design work, packages, process and contact details are all in one place.
 
 ## Offer
 
@@ -35,6 +39,6 @@ Then visit `http://localhost:8000`.
 
 ## Contact
 
+- Website + Portfolio: https://motionexamedia.vercel.app/
 - Instagram: [@motionexa.media](https://www.instagram.com/motionexa.media/) — DM **EDIT**
 - Email: contact.motionexa@gmail.com
-- Portfolio: https://motionexaxmedia.vercel.app/
